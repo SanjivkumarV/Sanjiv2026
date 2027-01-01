@@ -1,0 +1,168 @@
+   1  cd c/Devopsinsiders/Git_Demo/
+    2  ls
+    3  c/Devopsinsiders/Git_Demo/
+    4  /Devopsinsiders/Git_Demo/
+    5  cd /c/Devopsinsiders/Git_Demo~
+    6  pwd~
+    7  /c/Devopsinsiders/Git_Demo
+    8  /c/Devopsinsiders/Git_Demo
+    9  cd /c/Devopsinsiders/Git_Demo~
+   10  cd /c/Devopsinsiders/Git_Demo
+   11  pwd
+   12  ls
+   13  git status
+   14  git status
+   15  ls -la
+   16  git ls-file
+   17  git ls-files
+   18  git --online
+   19  git show
+   20  exit
+   21  cd Git_Demo/
+   22  git status
+   23  git init
+   24  vi new3.txt
+   25  vi new3.txt
+   26  vi new3.txt
+   27  git add new3.txt
+   28  touch S1.py S2.py
+   29  git add S1.py S2.py
+   30  git add .
+   31  git rm --cached *
+   32  git add *.py
+   33  git rm --cached *.py
+   34  git add *.py *.txt
+   35  git history
+   36  git commit -m "New"
+   37  git history
+   38  git status
+   39  git history
+   40  git add *.tf
+   41  git add *.tf
+   42  git add Sanju.tf
+   43  git status
+   44  cd ..
+   45  cd Terraform/
+   46  git add Sanju.tf
+   47  cd RG_11-11-2026/
+   48  git add Sanju.tf
+   49  ls
+   50  git add *.tf
+   51  cd ..
+   52  cd ..
+   53  cd /git-
+   54  cd /Git_Demo
+   55  cd Git_Demo
+   56  ls
+   57  git add *.tf
+   58  git add Sanju.txt
+   59  git status
+   60  git commit -m "Terraform code"
+   61  git remote add origin https://github/SanjivkumarV/Terraform-Resources
+   62  git remote -v
+   63  git push -u origin main
+   64  git push -u origin master
+   65  error: src refspec main does not match any
+   66  https://github/SanjivkumarV/Terraform-Resources
+   67  git remote -v
+   68  git status
+   69  git add .
+   70  git commit -m "Initial commit"
+   71  git push -u origin master
+   72  git branch -M main
+   73  git push -u origin main
+   74  git remote set-url origin https://github.com/SanjivkumarV/Terraform-Resources.git
+   75  git status
+   76  git remote -v
+   77  git push -u origin main
+   78  git rm -r --cached .
+   79  git add .
+   80  git commit -m "Add Terraform gitignore and clean repository"
+   81  git push -u origin main
+   82  git ls-files
+   83  git diff
+   84  git log --oneline
+   85  git remote -v
+   86  exit
+   87  git clone https://sanjiv10081988@dev.azure.com/sanjiv10081988/Nextops_infra/_git/Nextops_infra
+   88  git branch -m main
+   89  touch sanjiv
+   90  nano sanjiv 
+   91  cat sanjiv 
+   92  git add sanjiv
+   93  git restore
+   94  git restore sanjiv 
+   95  git checkout
+   96  git checkout sanjiv
+   97  git log
+   98  git commit -m "First"
+   99  git log
+  100  git restore sanjiv 
+  101  git checkout
+  102  nano sanjiv 
+  103  cat sanjiv 
+  104  git restore sanjiv 
+  105  cat sanjiv 
+  106  nano sanjiv 
+  107  cat sanjiv 
+  108  git add
+  109  git add .
+  110  cat sanjiv 
+  111  git log
+  112  git restore
+  113  git restore sanjiv 
+  114  cat sanjiv 
+  115  git commit -m "second"
+  116  git log
+  117  git checkout
+  118  cat sanjiv 
+  119  git status
+  120  git log
+  121  git version
+  122  pwd
+  123  git diff
+  124  git diff sanjiv
+  125  touch sanjiv2
+  126  nano sanjiv2
+  127  git add .
+  128  nano sanjiv2
+  129  cat sanjiv2
+  130  git diff
+  131  git add .
+  132  git diff
+  133  git diff sanjiv2
+  134  git diff --stage sanjiv2
+  135  git diff --staged sanjiv2
+  136  git status
+  137  && git log --oneline
+  138  && git branch
+  139  git branch
+  140  git status
+  141  git log --oneline
+  142  git log
+  143  git commit -m "sanjiv2"
+  144  git log
+  145  git log --oneline
+  146  git show 5269fdd
+  147  git show 5269fdd
+  148  git show 36818d4 
+  149  git rm 36818d4 
+  150  git rm sanjiv
+  151  git log
+  152  cat sanjiv
+  153  git mv sanjiv2 sanjiv
+  154  git add .
+  155  git commit -m "Third"
+  156  git log
+  157  git show
+  158  git --help
+  159  git remote -v
+  160  git remote add origin https://github.com/SanjivkumarV/Sanjiv2026.git
+  161  git remote -v
+  162  ls
+  163  git checkout
+  164  git branch
+  165  git branch feature1
+  166  git checkout feature1 
+  167  touch data
+  168  history
